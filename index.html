@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airport Primary Care | Dr. Shashikant A. Daya, MD — Atlanta &amp; East Point, GA</title>
+  <meta
+    name="description"
+    content="Airport Primary Care LLC serving Atlanta, East Point, Hapeville, College Park, and Fayetteville, GA at 3305 Bobby Brown Pkwy, Atlanta, GA 30344. Primary care, annual check-ups, preventive care, USCIS Form I-693 immigration physicals, chronic care, medical weight loss, sleep health, and rapid testing with Dr. Shashikant A. Daya, MD. Languages spoken: English, Spanish, and Gujarati."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="index.html" />
+  <meta property="og:title" content="Airport Primary Care | Dr. Shashikant A. Daya, MD — Atlanta &amp; East Point, GA" />
+  <meta
+    property="og:description"
+    content="Outpatient primary care, preventive care, USCIS Form I-693 immigration physicals, chronic care with in-house labs, medical weight loss, sleep health, and rapid testing in Atlanta &amp; East Point, GA. English, Spanish &amp; Gujarati spoken."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Google Fonts: Inter & Lora (Editorial Serif for Authoritative Clinical Headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+          },
+          colors: {
+            clinic: {
+              navy: '#002D56',      // Deep Authoritative Medical Navy
+              blue: '#0057B8',      // Primary Clinical Action Blue
+              blueHover: '#004494', // Hover Action Blue
+              sky: '#EBF3FA',       // Soft Tinted Clinical Surface
+              slate: '#F6F8FA',     // Crisp Off-White Section Surface
+              ink: '#1A202C',       // Primary Charcoal Text
+              muted: '#4A5568',     // Secondary Body Text
+              border: '#D8E1E8',    // Subtle Structural Border
+              alert: '#B91C1C',     // Emergency Notice Accent
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Hero Section Custom Styles -->
+  <style>
+    /* =========================================
+       Base & Reset Styles
+       ========================================= */
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    .hero-div {
+        margin: 0;
+        padding: 0;
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background-color: #f5f9ff;
+        color: #0f2942;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    /* =========================================
+       Hero Section Container
+       ========================================= */
+    .apc-hero {
+        width: 100%;
+        min-height: 600px;
+        position: relative;
+        overflow: hidden;
+        background-color: #f5f9ff;
+        display: flex;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Background Image & Gradient Overlay */
+    .apc-hero-bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+    }
+
+    .apc-hero-bg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center right;
+        display: block;
+    }
+
+    /* Smooth overlay ensuring text legibility over the image */
+    .apc-hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            90deg,
+            rgba(245, 249, 255, 0.15) 0%,
+            rgba(245, 249, 255, 0.80) 42%,
+            rgba(245, 249, 255, 0.15) 75%,
+            rgba(245, 249, 255, 0.01) 100%
+        );
+        z-index: 2;
+    }
+
+    /* =========================================
+       Content Wrapper
+       ========================================= */
+    .apc-hero-container {
+        position: relative;
+        z-index: 3;
+        width: 100%;
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 72px 5%;
+    }
+
+    .apc-hero-content {
+        max-width: 630px;
+    }
+
+    /* =========================================
+       1. Badge ("Your Health. Our Priority.")
+       ========================================= */
+    .apc-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background: #ffffff;
+        border: 1px solid rgba(229, 37, 50, 0.2);
+        border-radius: 50px;
+        color: #0057B8;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        box-shadow: 0 4px 12px rgba(15, 41, 66, 0.05);
+        margin-bottom: 22px;
+    }
+
+    .apc-badge-dot {
+        width: 8px;
+        height: 8px;
+        background-color: #0057B8;
+        border-radius: 50%;
+        display: inline-block;
+        box-shadow: 0 0 0 3px rgba(229, 37, 50, 0.2);
+    }
+
+    /* =========================================
+       2. Headings (H1 & H2)
+       ========================================= */
+    .apc-hero-title {
+        font-size: clamp(34px, 4.5vw, 52px);
+        font-weight: 700;
+        line-height: 1.15;
+        color: #0b2239;
+        margin: 0 0 14px 0;
+        letter-spacing: -0.02em;
+    }
+
+    .apc-hero-subtitle {
+        font-size: clamp(19px, 2.2vw, 24px);
+        font-weight: 500;
+        line-height: 1.45;
+        color: #3b526b;
+        margin: 0 0 34px 0;
+    }
+
+    /* =========================================
+       3. Call-to-Action (CTA) Buttons
+       ========================================= */
+    .apc-cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 42px;
+    }
+
+    /* Primary CTA: Call Us Today */
+    .apc-btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 28px;
+        background: #0057B8;
+        color: #ffffff !important;
+        text-decoration: none !important;
+        font-size: 16px;
+        font-weight: 700;
+        border-radius: 8px;
+        border: 2px solid #0057B8;
+        box-shadow: 0 8px 20px rgba(229, 37, 50, 0.25);
+        transition: all 0.25s ease;
+        cursor: pointer;
+    }
+
+    .apc-btn-primary:hover {
+        background: #207de4;
+        border-color: #207de4;
+        transform: translateY(-2px);
+        box-shadow: #207de4;
+    }
+
+    /* Secondary CTA: Request an Appointment */
+    .apc-btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px 28px;
+        background: #ffffff;
+        color: #0b2239 !important;
+        text-decoration: none !important;
+        font-size: 16px;
+        font-weight: 700;
+        border-radius: 8px;
+        border: 2px solid #d0deee;
+        box-shadow: 0 4px 14px rgba(15, 41, 66, 0.06);
+        transition: all 0.25s ease;
+        cursor: pointer;
+    }
+
+    .apc-btn-secondary:hover {
+        border-color: #0b2239;
+        background: #f8fbff;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(15, 41, 66, 0.1);
+    }
+
+    .apc-btn-icon {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+    }
+
+    /* =========================================
+       4. Trust Indicators / USPs
+       ========================================= */
+    .apc-trust-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 24px;
+        padding-top: 26px;
+        border-top: 1px solid rgba(15, 41, 66, 0.12);
+    }
+
+    .apc-trust-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        color: #000;
+    }
+
+    .apc-trust-icon-box {
+        width: 38px;
+        height: 38px;
+        border-radius: 8px;
+        background: #ffffff;
+        color: #0057B8;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 3px 10px rgba(15, 41, 66, 0.07);
+        border: 1px solid rgba(229, 37, 50, 0.12);
+        flex-shrink: 0;
+    }
+
+    .apc-trust-icon-box svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* =========================================
+       Responsive Breakpoints (Tablet & Mobile)
+       ========================================= */
+    @media (max-width: 1024px) {
+        .apc-hero {
+            min-height: 520px;
+        }
+
+        .apc-hero-overlay {
+            background: linear-gradient(
+                90deg,
+                rgba(245, 249, 255, 0.97) 0%,
+                rgba(245, 249, 255, 0.92) 58%,
+                rgba(245, 249, 255, 0.65) 100%
+            );
+        }
+    }
+
+    @media (max-width: 767px) {
+        .apc-hero {
+            flex-direction: column;
+            min-height: auto;
+        }
+
+        /* Stack image cleanly at the top on mobile so building remains clearly visible */
+        .apc-hero-bg {
+            position: relative;
+            height: 240px;
+            order: 1;
+        }
+
+        .apc-hero-overlay {
+            background: linear-gradient(
+                180deg,
+                rgba(245, 249, 255, 0) 60%,
+                rgba(245, 249, 255, 1) 100%
+            );
+        }
+
+        .apc-hero-container {
+            order: 2;
+            padding: 24px 20px 44px;
+        }
+
+        .apc-cta-group {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .apc-btn-primary,
+        .apc-btn-secondary {
+            width: 100%;
+            padding: 15px 20px;
+        }
+
+        .apc-trust-bar {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 14px;
+            padding-top: 22px;
+        }
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data: MedicalClinic -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Airport Primary Care LLC",
+      "telephone": "+1-404-806-8181",
+      "email": "Airportpc4@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3305 Bobby Brown Pkwy",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "postalCode": "30344",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      ],
+      "employee": {
+        "@type": "Physician",
+        "name": "Dr. Shashikant A. Daya, MD",
+        "knowsLanguage": ["English", "Spanish", "Gujarati"]
+      },
+      "knowsLanguage": ["English", "Spanish", "Gujarati"],
+      "medicalSpecialty": ["PrimaryCare", "PreventiveMedicine"],
+      "areaServed": [
+        { "@type": "City", "name": "Atlanta", "addressRegion": "GA" },
+        { "@type": "City", "name": "East Point", "addressRegion": "GA" },
+        { "@type": "City", "name": "Hapeville", "addressRegion": "GA" },
+        { "@type": "City", "name": "College Park", "addressRegion": "GA" },
+        { "@type": "City", "name": "Fayetteville", "addressRegion": "GA" }
+      ],
+      "availableService": [
+        { "@type": "MedicalProcedure", "name": "Primary Care and Annual Check-Ups" },
+        { "@type": "MedicalProcedure", "name": "Preventive Care" },
+        { "@type": "MedicalProcedure", "name": "Immigration Physicals (USCIS Form I-693)" },
+        { "@type": "MedicalProcedure", "name": "Chronic Condition Care" },
+        { "@type": "MedicalProcedure", "name": "Medical Weight Loss and Sleep Health" },
+        { "@type": "MedicalProcedure", "name": "Rapid Diagnostic Testing" }
+      ]
+    }
+  </script>
+</head>
+<body class="bg-white text-clinic-ink font-sans antialiased selection:bg-clinic-blue selection:text-white overflow-x-hidden">
+  <!-- Skip Link -->
+  <a
+    href="#main-content"
+    class="fixed -top-16 left-4 z-50 bg-clinic-blue text-white font-semibold px-4 py-2.5 rounded-lg shadow-lg focus:top-4 transition-all"
+  >
+    Skip to main content
+  </a>
+
+  <!-- Top Utility Bar: Clinic Hours, Address, Languages & Emergency Alert -->
+  <div class="bg-clinic-navy text-white text-xs sm:text-[13px] border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col lg:flex-row items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-3 gap-y-1 text-center lg:text-left">
+        <span class="inline-flex items-center gap-1.5 font-semibold text-sky-200">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          By Appointment Only: Mon–Thu (10:00 AM – 5:00 PM)
+        </span>
+        <span class="hidden sm:inline text-white/40">|</span>
+        <span class="text-white/90">Serving Atlanta &amp; East Point, GA (3305 Bobby Brown Pkwy)</span>
+        <span class="hidden sm:inline text-white/40">|</span>
+        <span class="font-medium text-sky-200">Languages: English, Spanish &amp; Gujarati</span>
+        <span class="hidden sm:inline text-white/40">|</span>
+        <span class="font-semibold text-amber-200">Emergency? Call 911.</span>
+      </div>
+      <div class="flex items-center gap-4 shrink-0">
+        <a
+          href="tel:+14048068181"
+          class="inline-flex items-center gap-1.5 font-semibold text-white hover:text-sky-200 transition-colors"
+        >
+          <svg class="w-3.5 h-3.5 text-sky-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          <span>404-806-8181</span>
+        </a>
+        <a
+          href="contact.html"
+          class="inline-flex items-center gap-1.5 bg-white text-clinic-navy hover:bg-clinic-sky font-bold px-3.5 py-1 rounded-full text-xs transition-colors"
+        >
+          Request Appointment
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-clinic-border shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Clinic Brand & Logo -->
+      <a href="index.html" class="flex items-center gap-3.5 min-w-0 group" aria-label="Airport Primary Care Home">
+        <div class="h-12 min-w-[68px] px-2.5 py-1.5 rounded-xl bg-clinic-slate border border-clinic-border flex items-center justify-center shrink-0 overflow-hidden group-hover:border-clinic-blue transition-colors">
+          <img
+            id="header-logo-img"
+            src="img/logo.png"
+            alt="Airport Primary Care logo"
+            class="max-h-9 w-auto object-contain"
+            onerror="this.style.display='none'; document.getElementById('header-logo-fallback').style.display='flex';"
+          />
+          <span id="header-logo-fallback" style="display:none;" class="items-center gap-1.5 font-extrabold text-sm text-clinic-navy">
+            <span class="bg-clinic-blue text-white w-6 h-6 rounded-md inline-flex items-center justify-center text-base leading-none">+</span>
+            <span>APC</span>
+          </span>
+        </div>
+        <div class="min-w-0">
+          <div class="font-serif font-bold text-lg sm:text-xl text-clinic-navy tracking-tight truncate group-hover:text-clinic-blue transition-colors">
+            Airport Primary Care
+          </div>
+        <!--   <div class="text-xs font-medium text-clinic-muted truncate">
+            Dr. Shashikant A. Daya, MD &bull; Atlanta &amp; East Point, GA
+          </div> -->
+        </div>
+      </a>
+
+      <!-- Desktop Navigation (Multi-Page Internal Links) -->
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Primary Navigation">
+        <a
+          href="index.html"
+          aria-current="page"
+          class="px-3.5 py-2 rounded-lg text-[15px] font-semibold bg-clinic-sky text-clinic-blue transition-colors"
+        >
+          Home
+        </a>
+
+        <!-- Care & Services Mega Dropdown -->
+        <div class="relative" id="services-dropdown-wrap">
+          <button
+            type="button"
+            id="services-dropdown-btn"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="services-dropdown-menu"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-[15px] font-semibold text-clinic-ink hover:text-clinic-blue hover:bg-clinic-slate transition-colors cursor-pointer"
+          >
+            <span>Care &amp; Services</span>
+            <svg class="w-4 h-4 text-clinic-muted transition-transform duration-150" id="services-chevron" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+
+          <div
+            id="services-dropdown-menu"
+            role="menu"
+            aria-labelledby="services-dropdown-btn"
+            class="hidden absolute left-0 mt-2 w-[620px] bg-white border border-clinic-border rounded-2xl shadow-xl p-4 z-50"
+          >
+            <div class="px-3 pb-2.5 mb-2 border-b border-clinic-border flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-clinic-navy">Clinical Departments &amp; Exams</span>
+              <span class="text-xs text-clinic-muted">In-House Labs Available</span>
+            </div>
+            <div class="grid grid-cols-2 gap-1.5">
+              <a href="primary-care.html" role="menuitem" class="block p-3 rounded-xl hover:bg-clinic-sky transition-colors group">
+                <div class="text-sm font-bold text-clinic-navy group-hover:text-clinic-blue">Primary Care &amp; Annual Check-Ups</div>
+                <div class="text-xs text-clinic-muted mt-0.5">Wellness exams, school/sports physicals, vaccines</div>
+              </a>
+              <a href="preventive-care.html" role="menuitem" class="block p-3 rounded-xl hover:bg-clinic-sky transition-colors group">
+                <div class="text-sm font-bold text-clinic-navy group-hover:text-clinic-blue">Preventive Care</div>
+                <div class="text-xs text-clinic-muted mt-0.5">Routine preventive screenings &amp; wellness visits</div>
+              </a>
+              <a href="immigration-exams.html" role="menuitem" class="block p-3 rounded-xl hover:bg-clinic-sky transition-colors group">
+                <div class="text-sm font-bold text-clinic-navy group-hover:text-clinic-blue">Immigration Physicals (Form I-693)</div>
+                <div class="text-xs text-clinic-muted mt-0.5">USCIS green card physicals, in-house labs, TB &amp; sealed envelope</div>
+              </a>
+              <a href="chronic-care.html" role="menuitem" class="block p-3 rounded-xl hover:bg-clinic-sky transition-colors group">
+                <div class="text-sm font-bold text-clinic-navy group-hover:text-clinic-blue">Chronic Condition Care</div>
+                <div class="text-xs text-clinic-muted mt-0.5">Diabetes, blood pressure, thyroid &amp; in-house labs</div>
+              </a>
+              <a href="weight-sleep.html" role="menuitem" class="block p-3 rounded-xl hover:bg-clinic-sky transition-colors group">
+                <div class="text-sm font-bold text-clinic-navy group-hover:text-clinic-blue">Medical Weight Loss &amp; Sleep Health</div>
+                <div class="text-xs text-clinic-muted mt-0.5">Weight guidance, sleep apnea &amp; fatigue evaluations</div>
+              </a>
+              <a href="rapid-testing.html" role="menuitem" class="block p-3 rounded-xl hover:bg-clinic-sky transition-colors group">
+                <div class="text-sm font-bold text-clinic-navy group-hover:text-clinic-blue">Rapid Diagnostic Testing</div>
+                <div class="text-xs text-clinic-muted mt-0.5">Rapid strep, flu, COVID-19 &amp; UTI testing</div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a
+          href="dr-daya.html"
+          class="px-3.5 py-2 rounded-lg text-[15px] font-semibold text-clinic-ink hover:text-clinic-blue hover:bg-clinic-slate transition-colors"
+        >
+          Dr. Daya
+        </a>
+        <a
+          href="contact.html"
+          class="px-3.5 py-2 rounded-lg text-[15px] font-semibold text-clinic-ink hover:text-clinic-blue hover:bg-clinic-slate transition-colors"
+        >
+          Contact &amp; Location
+        </a>
+        <a
+          href="policies.html"
+          class="px-3.5 py-2 rounded-lg text-[15px] font-semibold text-clinic-ink hover:text-clinic-blue hover:bg-clinic-slate transition-colors"
+        >
+          Patient Policies
+        </a>
+      </nav>
+
+      <!-- Desktop Primary CTA -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a
+          href="contact.html"
+          class="inline-flex items-center gap-2 bg-clinic-blue hover:bg-clinic-blueHover text-white font-semibold text-sm px-5 py-2.5 rounded-full shadow-xs transition-all"
+        >
+          <span>Request an Appointment</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        class="lg:hidden inline-flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-xl border border-clinic-border bg-clinic-slate text-clinic-navy font-semibold text-sm cursor-pointer"
+      >
+        <span>Menu</span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden bg-white border-t border-clinic-border px-4 pt-3 pb-6 space-y-1 shadow-lg">
+      <a href="index.html" aria-current="page" class="block px-3 py-2.5 rounded-xl text-base font-semibold bg-clinic-sky text-clinic-blue">Home</a>
+      <div class="px-3 pt-3 pb-1 text-xs font-bold uppercase tracking-wider text-clinic-muted">Care &amp; Clinical Services</div>
+      <a href="primary-care.html" class="block px-3 py-2 rounded-xl text-sm font-medium text-clinic-ink hover:bg-clinic-sky">Primary Care &amp; Annual Check-Ups</a>
+      <a href="preventive-care.html" class="block px-3 py-2 rounded-xl text-sm font-medium text-clinic-ink hover:bg-clinic-sky">Preventive Care</a>
+      <a href="immigration-exams.html" class="block px-3 py-2 rounded-xl text-sm font-medium text-clinic-ink hover:bg-clinic-sky">Immigration Physicals (Form I-693)</a>
+      <a href="chronic-care.html" class="block px-3 py-2 rounded-xl text-sm font-medium text-clinic-ink hover:bg-clinic-sky">Chronic Condition Care</a>
+      <a href="weight-sleep.html" class="block px-3 py-2 rounded-xl text-sm font-medium text-clinic-ink hover:bg-clinic-sky">Medical Weight Loss &amp; Sleep Health</a>
+      <a href="rapid-testing.html" class="block px-3 py-2 rounded-xl text-sm font-medium text-clinic-ink hover:bg-clinic-sky">Rapid Diagnostic Testing</a>
+      <div class="border-t border-clinic-border my-2"></div>
+      <a href="dr-daya.html" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-clinic-navy hover:bg-clinic-sky">Dr. Daya</a>
+      <a href="contact.html" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-clinic-navy hover:bg-clinic-sky">Contact &amp; Location</a>
+      <a href="policies.html" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-clinic-navy hover:bg-clinic-sky">Patient Policies</a>
+      <div class="pt-3">
+        <a href="contact.html" class="w-full inline-flex items-center justify-center bg-clinic-blue text-white font-semibold px-5 py-3 rounded-full">
+          Request an Appointment
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero-div">
+    <section class="apc-hero" aria-label="Airport Primary Care Hero">
+      <!-- Background Image & Legibility Gradient -->
+      <div class="apc-hero-bg">
+        <img
+          src="img/hero.jpg"
+          alt="Airport Primary Care Clinic Building"
+        />
+        <div class="apc-hero-overlay"></div>
+      </div>
+
+      <!-- Hero Foreground Content -->
+      <div class="apc-hero-container">
+        <div class="apc-hero-content">
+          <!-- Badge -->
+          <div class="apc-badge">
+            Your Health. Our Priority.
+          </div>
+
+          <!-- H1 and H2 -->
+          <h1 class="apc-hero-title">Quality Primary Care in East Point, GA.</h1>
+          <h2 class="apc-hero-subtitle">Care for you and your family.</h2>
+
+          <!-- Call-to-Action (CTA) Buttons -->
+          <div class="apc-cta-group">
+            <a href="tel:4048068181" class="apc-btn-primary" aria-label="Call Us Today at 404-806-8181">
+              <svg class="apc-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Call Us Today</span>
+            </a>
+
+            <a href="contact.html" class="apc-btn-secondary">
+              <svg class="apc-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Request an Appointment</span>
+            </a>
+          </div>
+
+          <!-- Trust Indicators / USP -->
+          <div class="apc-trust-bar">
+            <div class="apc-trust-item">
+              <span class="apc-trust-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"></path>
+                  <path d="M7 12h2.5l1.5 -3l2 6l1.5 -3h2.5"></path>
+                </svg>
+              </span>
+              <span>Trusted Care</span>
+            </div>
+
+            <div class="apc-trust-item">
+              <span class="apc-trust-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </span>
+              <span>Family Friendly</span>
+            </div>
+
+            <div class="apc-trust-item">
+              <span class="apc-trust-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 21h8"></path>
+                  <path d="M12 17v4"></path>
+                  <path d="M7 4h10v5a5 5 0 0 1-10 0V4z"></path>
+                  <path d="M7 6H4v2a4 4 0 0 0 4 4"></path>
+                  <path d="M17 6h3v2a4 4 0 0 1-4 4"></path>
+                </svg>
+              </span>
+              <span>30+ Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Main Home Page Content -->
+  <main id="main-content">
+    <!-- Clinical Overview & Facility Intro Section -->
+    <section class="bg-gradient-to-b from-clinic-sky/80 via-clinic-slate to-white border-b border-clinic-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 bg-white border border-clinic-border text-clinic-navy text-xs font-bold px-3.5 py-1.5 rounded-full shadow-2xs">
+              <span class="w-2 h-2 rounded-full bg-clinic-blue"></span>
+              <span>Atlanta &amp; East Point Township, GA &bull; Primary &amp; Preventive Care</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-clinic-navy tracking-tight leading-[1.12] mt-5">
+              Transforming your care with trusted, patient-centered medicine
+            </h2>
+            <p class="text-base sm:text-lg text-clinic-muted leading-relaxed mt-5 max-w-2xl">
+              Led by <strong class="text-clinic-ink font-semibold">Dr. Shashikant A. Daya, MD</strong>, Airport Primary Care LLC serves patients across <strong class="text-clinic-ink font-semibold">Atlanta and East Point, GA</strong> with comprehensive primary care, annual check-ups, preventive care, <strong class="text-clinic-ink font-semibold">immigration physicals (USCIS Form I-693)</strong>, chronic disease management with in-house labs, and rapid testing.
+            </p>
+
+            <!-- Multilingual Care Highlight Banner -->
+            <div class="mt-5 inline-flex flex-wrap items-center gap-2.5 bg-white border border-clinic-blue/25 px-4 py-2.5 rounded-2xl shadow-2xs">
+              <span class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Multilingual Care:</span>
+              <span class="text-xs sm:text-sm font-semibold text-clinic-navy">We speak English, Spanish &amp; Gujarati</span>
+            </div>
+
+            <!-- Dual Action Pillars -->
+            <div class="mt-7 flex flex-wrap items-center gap-4">
+              <a
+                href="contact.html"
+                class="inline-flex items-center gap-2.5 bg-clinic-blue hover:bg-clinic-blueHover text-white font-semibold px-7 py-4 rounded-full text-base shadow-sm transition-all"
+              >
+                <span>Request an Appointment</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+              <a
+                href="immigration-exams.html"
+                class="inline-flex items-center gap-2 bg-white hover:bg-clinic-sky text-clinic-navy border border-clinic-navy/25 font-semibold px-6 py-4 rounded-full text-base transition-colors"
+              >
+                <span>Immigration Physicals (Form I-693)</span>
+              </a>
+            </div>
+
+            <!-- Quick Clinical Highlights -->
+            <div class="mt-8 pt-6 border-t border-clinic-border grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+              <div class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-clinic-sky text-clinic-blue flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">&#10003;</span>
+                <div>
+                  <div class="font-bold text-clinic-navy">Atlanta &amp; East Point</div>
+                  <div class="text-xs text-clinic-muted">Serving East Point Township</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-clinic-sky text-clinic-blue flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">&#10003;</span>
+                <div>
+                  <div class="font-bold text-clinic-navy">In-House Lab Work</div>
+                  <div class="text-xs text-clinic-muted">A1C, lipids, kidney &amp; TB</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-clinic-sky text-clinic-blue flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">&#10003;</span>
+                <div>
+                  <div class="font-bold text-clinic-navy">3 Languages Spoken</div>
+                  <div class="text-xs text-clinic-muted">English, Spanish, Gujarati</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Clinic Facility Card & Direct Access Box -->
+          <div class="lg:col-span-5 space-y-5">
+            <figure class="bg-white border border-clinic-border rounded-2xl overflow-hidden shadow-xs m-0">
+              <img
+                src="img/clinic-building.jpeg"
+                alt="Airport Primary Care outpatient clinic serving Atlanta and East Point, GA"
+                class="w-full h-64 object-cover bg-clinic-slate"
+              />
+              <div id="slot-building-note" style="display:none;" class="flex-col items-center justify-center text-center p-8 bg-clinic-sky/60 border-b border-clinic-border min-h-[200px]">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-white px-3 py-1 rounded-full border border-clinic-border mb-2">
+                  Atlanta &amp; East Point Outpatient Clinic
+                </span>
+                <div class="font-serif font-bold text-lg text-clinic-navy">Airport Primary Care LLC</div>
+                <div class="text-sm text-clinic-muted mt-1">3305 Bobby Brown Pkwy, Atlanta, GA 30344</div>
+              </div>
+              <figcaption class="px-4 py-3.5 bg-white flex flex-wrap items-center justify-between gap-2 text-xs text-clinic-muted">
+                <span><strong class="text-clinic-ink">Atlanta &amp; East Point Area:</strong> 3305 Bobby Brown Pkwy, Atlanta, GA 30344</span>
+                <a
+                  href="https://www.google.com/maps/place/Airport+Primary+Care:+Shashikant+Daya,+MD/@33.6652855,-84.4311301,17z/data=!3m1!4b1!4m6!3m5!1s0x88f4fd50f63b41bd:0xf366558d59cbd9a6!8m2!3d33.6652811!4d-84.4285498!16s%2Fg%2F1tgpc34_?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="font-semibold text-clinic-blue hover:underline"
+                >
+                  View Map &nearr;
+                </a>
+              </figcaption>
+            </figure>
+
+            <div class="bg-white border border-clinic-border rounded-2xl p-5 shadow-2xs flex items-center justify-between gap-4">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Direct Scheduling &amp; Email</div>
+                <a href="tel:+14048068181" class="font-serif text-xl sm:text-2xl font-bold text-clinic-navy hover:text-clinic-blue transition-colors block">
+                  404-806-8181
+                </a>
+                <a href="mailto:Airportpc4@gmail.com" class="text-xs font-semibold text-clinic-blue hover:underline block mt-0.5">
+                  Airportpc4@gmail.com
+                </a>
+              </div>
+              <a href="contact.html" class="shrink-0 px-4 py-2.5 rounded-xl bg-clinic-sky hover:bg-clinic-blue text-clinic-navy hover:text-white font-semibold text-xs sm:text-sm transition-colors">
+                Book Visit &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care & Conditions Finder Section -->
+    <section class="py-12 sm:py-14 bg-white border-b border-clinic-border" aria-labelledby="care-finder-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5">
+            <div class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Care &amp; Conditions Finder</div>
+            <h2 id="care-finder-heading" class="font-serif text-2xl sm:text-3xl font-bold text-clinic-navy mt-1">
+              Find primary care &amp; diagnostic services
+            </h2>
+            <p class="text-sm text-clinic-muted mt-2 leading-relaxed">
+              Search by condition, lab test, or exam type—or select a clinical topic below. Care available in English, Spanish, and Gujarati.
+            </p>
+            <div class="mt-4 relative">
+              <label for="service-search-input" class="sr-only">Search services or conditions</label>
+              <input
+                id="service-search-input"
+                type="search"
+                placeholder="Search e.g. immigration physicals, I-693, diabetes, flu, sleep..."
+                class="w-full pl-11 pr-4 py-3.5 rounded-full border border-clinic-border bg-clinic-slate focus:bg-white focus:border-clinic-blue focus:outline-none text-sm text-clinic-ink transition-colors"
+              />
+              <svg class="w-5 h-5 text-clinic-muted absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="text-xs font-bold uppercase tracking-wider text-clinic-muted mb-3">
+              Commonly Requested Exams &amp; Care Topics
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="immigration-exams.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Immigration Physicals (Form I-693)</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="primary-care.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Annual Wellness Physical</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="chronic-care.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Diabetes &amp; A1C Labs</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="chronic-care.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>High Blood Pressure</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="chronic-care.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Thyroid Care</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="weight-sleep.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Medical Weight Loss</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="weight-sleep.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Sleep Apnea &amp; Fatigue</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="rapid-testing.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>Rapid Strep, Flu &amp; COVID-19</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="rapid-testing.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>UTI Testing</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+              <a href="primary-care.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-clinic-border bg-white hover:bg-clinic-sky hover:border-clinic-blue text-clinic-navy hover:text-clinic-blue text-xs sm:text-sm font-semibold transition-colors">
+                <span>School &amp; Sports Physicals</span>
+                <span class="text-clinic-blue" aria-hidden="true">&rsaquo;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinical Services Directory Grid -->
+    <section class="py-14 sm:py-16 bg-clinic-slate" aria-labelledby="services-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-clinic-border">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Clinical Departments</div>
+            <h2 id="services-heading" class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-clinic-navy mt-1">
+              Outpatient Medical Services
+            </h2>
+          </div>
+          <p id="service-filter-status" class="text-sm text-clinic-muted">
+            Showing all 6 clinical departments
+          </p>
+        </div>
+
+        <div id="home-services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+          <!-- Card 1: Primary Care -->
+          <article
+            data-service-card
+            data-keywords="wellness checkup physical school sports college vaccine flu shot teen adult primary care"
+            class="bg-white border border-clinic-border hover:border-clinic-blue rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs hover:shadow-md transition-all"
+          >
+            <div>
+              <img
+                src="img/pcc.jpg"
+                alt="Physician conducting an annual primary care wellness check-up"
+                class="w-full h-44 object-cover bg-clinic-slate"
+              />
+              <div class="p-6 sm:p-7">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-3 py-1 rounded-md">
+                  Primary Care
+                </span>
+                <h3 class="font-serif font-bold text-xl text-clinic-navy mt-3.5 mb-2.5 leading-snug">
+                  <a href="primary-care.html" class="hover:text-clinic-blue transition-colors">
+                    Primary Care &amp; Annual Check-Ups
+                  </a>
+                </h3>
+                <p class="text-sm text-clinic-muted leading-relaxed">
+                  Wellness exams, school/college/sports physicals, flu shots &amp; adult vaccinations, and screenings for teens and adults.
+                </p>
+                <ul class="mt-4 pt-4 border-t border-clinic-border space-y-2 text-xs sm:text-[13px] text-clinic-ink">
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Wellness exams and annual check-ups</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>School, college, and sports physicals</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Flu shots and adult vaccinations</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Preventive screenings for teens and adults</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 py-4 border-t border-clinic-border flex items-center justify-between text-sm bg-clinic-slate/40">
+              <a href="primary-care.html" class="font-semibold text-clinic-blue hover:underline">Explore Care &rarr;</a>
+              <a href="contact.html" class="font-semibold text-clinic-navy hover:text-clinic-blue">Book Visit</a>
+            </div>
+          </article>
+
+          <!-- Card 2: Preventive Care -->
+          <article
+            data-service-card
+            data-keywords="preventive screening wellness risk vaccination health maintenance"
+            class="bg-white border border-clinic-border hover:border-clinic-blue rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs hover:shadow-md transition-all"
+          >
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=80"
+                alt="Preventive medicine and patient health screening consultation"
+                class="w-full h-44 object-cover bg-clinic-slate"
+              />
+              <div class="p-6 sm:p-7">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-3 py-1 rounded-md">
+                  Preventive Care
+                </span>
+                <h3 class="font-serif font-bold text-xl text-clinic-navy mt-3.5 mb-2.5 leading-snug">
+                  <a href="preventive-care.html" class="hover:text-clinic-blue transition-colors">
+                    Preventive Care
+                  </a>
+                </h3>
+                <p class="text-sm text-clinic-muted leading-relaxed">
+                  Routine preventive screenings, check-ups, and ongoing wellness care in Atlanta &amp; East Point, GA.
+                </p>
+                <ul class="mt-4 pt-4 border-t border-clinic-border space-y-2 text-xs sm:text-[13px] text-clinic-ink">
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Preventive health check-ups and screenings</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Baseline wellness and risk review</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Vaccination review and updates</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Coordinated follow-up within primary care</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 py-4 border-t border-clinic-border flex items-center justify-between text-sm bg-clinic-slate/40">
+              <a href="preventive-care.html" class="font-semibold text-clinic-blue hover:underline">Explore Care &rarr;</a>
+              <a href="contact.html" class="font-semibold text-clinic-navy hover:text-clinic-blue">Book Visit</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Immigration Physicals -->
+          <article
+            data-service-card
+            data-keywords="immigration physicals green card uscis i-693 i693 tb tuberculosis sealed envelope civil surgeon"
+            class="bg-white border border-clinic-border hover:border-clinic-blue rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs hover:shadow-md transition-all"
+          >
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80"
+                alt="USCIS Form I-693 immigration physical documentation and medical evaluation"
+                class="w-full h-44 object-cover bg-clinic-slate"
+              />
+              <div class="p-6 sm:p-7">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-3 py-1 rounded-md">
+                  Immigration Physicals
+                </span>
+                <h3 class="font-serif font-bold text-xl text-clinic-navy mt-3.5 mb-2.5 leading-snug">
+                  <a href="immigration-exams.html" class="hover:text-clinic-blue transition-colors">
+                    Immigration Physicals (USCIS Form I-693)
+                  </a>
+                </h3>
+                <p class="text-sm text-clinic-muted leading-relaxed">
+                  USCIS immigration physicals (Form I-693) with in-house lab work, TB screening, vaccination review, and sealed USCIS envelope.
+                </p>
+                <ul class="mt-4 pt-4 border-t border-clinic-border space-y-2 text-xs sm:text-[13px] text-clinic-ink">
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Immigration physicals / USCIS Form I-693 medical exams</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>In-house lab work and TB screening</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Vaccination record review and updates</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Completed sealed USCIS envelope ready for filing</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 py-4 border-t border-clinic-border flex items-center justify-between text-sm bg-clinic-slate/40">
+              <a href="immigration-exams.html" class="font-semibold text-clinic-blue hover:underline">Explore Care &rarr;</a>
+              <a href="contact.html" class="font-semibold text-clinic-navy hover:text-clinic-blue">Book Visit</a>
+            </div>
+          </article>
+
+          <!-- Card 4: Chronic Condition Care -->
+          <article
+            data-service-card
+            data-keywords="diabetes blood pressure hypertension thyroid a1c cholesterol kidney labs medication refill"
+            class="bg-white border border-clinic-border hover:border-clinic-blue rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs hover:shadow-md transition-all"
+          >
+            <div>
+              <img
+                src="img/ccm.jpg"
+                alt="In-house diagnostic laboratory testing for A1C, cholesterol, and kidney health"
+                class="w-full h-44 object-cover bg-clinic-slate"
+              />
+              <div class="p-6 sm:p-7">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-3 py-1 rounded-md">
+                  Chronic Care &amp; Labs
+                </span>
+                <h3 class="font-serif font-bold text-xl text-clinic-navy mt-3.5 mb-2.5 leading-snug">
+                  <a href="chronic-care.html" class="hover:text-clinic-blue transition-colors">
+                    Chronic Condition Care
+                  </a>
+                </h3>
+                <p class="text-sm text-clinic-muted leading-relaxed">
+                  Diabetes care, high blood pressure, and thyroid conditions with in-house A1C, cholesterol, and kidney labs.
+                </p>
+                <ul class="mt-4 pt-4 border-t border-clinic-border space-y-2 text-xs sm:text-[13px] text-clinic-ink">
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Diabetes care, high blood pressure, and thyroid conditions</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>In-house A1C, cholesterol, and kidney labs</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Medication reviews and refill coordination</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Scheduled visits for ongoing management</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 py-4 border-t border-clinic-border flex items-center justify-between text-sm bg-clinic-slate/40">
+              <a href="chronic-care.html" class="font-semibold text-clinic-blue hover:underline">Explore Care &rarr;</a>
+              <a href="contact.html" class="font-semibold text-clinic-navy hover:text-clinic-blue">Book Visit</a>
+            </div>
+          </article>
+
+          <!-- Card 5: Medical Weight Loss & Sleep Health -->
+          <article
+            data-service-card
+            data-keywords="weight loss obesity sleep apnea fatigue tiredness sleepiness"
+            class="bg-white border border-clinic-border hover:border-clinic-blue rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs hover:shadow-md transition-all"
+          >
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80"
+                alt="Medical weight management and healthy sleep wellness consultation"
+                class="w-full h-44 object-cover bg-clinic-slate"
+              />
+              <div class="p-6 sm:p-7">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-3 py-1 rounded-md">
+                  Weight &amp; Sleep
+                </span>
+                <h3 class="font-serif font-bold text-xl text-clinic-navy mt-3.5 mb-2.5 leading-snug">
+                  <a href="weight-sleep.html" class="hover:text-clinic-blue transition-colors">
+                    Medical Weight Loss &amp; Sleep Health
+                  </a>
+                </h3>
+                <p class="text-sm text-clinic-muted leading-relaxed">
+                  Medical weight loss support alongside sleep apnea and fatigue evaluations.
+                </p>
+                <ul class="mt-4 pt-4 border-t border-clinic-border space-y-2 text-xs sm:text-[13px] text-clinic-ink">
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Medical weight loss guidance and follow-ups</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Sleep apnea evaluations</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Fatigue and daytime sleepiness evaluations</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Review of relevant lab panels and history</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 py-4 border-t border-clinic-border flex items-center justify-between text-sm bg-clinic-slate/40">
+              <a href="weight-sleep.html" class="font-semibold text-clinic-blue hover:underline">Explore Care &rarr;</a>
+              <a href="contact.html" class="font-semibold text-clinic-navy hover:text-clinic-blue">Book Visit</a>
+            </div>
+          </article>
+
+          <!-- Card 6: Rapid Diagnostic Testing -->
+          <article
+            data-service-card
+            data-keywords="rapid test strep flu covid covid-19 uti urinary tract infection sore throat fever"
+            class="bg-white border border-clinic-border hover:border-clinic-blue rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs hover:shadow-md transition-all"
+          >
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=800&q=80"
+                alt="Rapid diagnostic point-of-care testing for strep, flu, COVID-19, and UTI"
+                class="w-full h-44 object-cover bg-clinic-slate"
+              />
+              <div class="p-6 sm:p-7">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-3 py-1 rounded-md">
+                  Rapid Testing
+                </span>
+                <h3 class="font-serif font-bold text-xl text-clinic-navy mt-3.5 mb-2.5 leading-snug">
+                  <a href="rapid-testing.html" class="hover:text-clinic-blue transition-colors">
+                    Rapid Diagnostic Testing
+                  </a>
+                </h3>
+                <p class="text-sm text-clinic-muted leading-relaxed">
+                  Timely rapid strep, flu, COVID-19, and UTI testing during scheduled or same-day visits.
+                </p>
+                <ul class="mt-4 pt-4 border-t border-clinic-border space-y-2 text-xs sm:text-[13px] text-clinic-ink">
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Rapid strep testing</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Rapid flu testing</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>Rapid COVID-19 testing</span></li>
+                  <li class="flex items-start gap-2"><span class="text-clinic-blue font-bold mt-0.5">&#10003;</span><span>UTI testing</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 py-4 border-t border-clinic-border flex items-center justify-between text-sm bg-clinic-slate/40">
+              <a href="rapid-testing.html" class="font-semibold text-clinic-blue hover:underline">Explore Care &rarr;</a>
+              <a href="contact.html" class="font-semibold text-clinic-navy hover:text-clinic-blue">Book Visit</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="no-services-match" class="hidden mt-8 bg-white border border-clinic-border rounded-2xl p-8 text-center">
+          <p class="font-serif text-lg font-bold text-clinic-navy">No matching service found for your search.</p>
+          <p class="text-sm text-clinic-muted mt-1">Try searching for "primary care", "immigration physicals", "diabetes", or call 404-806-8181.</p>
+          <button type="button" id="reset-service-search" class="mt-4 px-5 py-2 rounded-full bg-clinic-blue text-white text-sm font-semibold cursor-pointer">
+            Reset Filter
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Physician Spotlight & Multilingual Care Section -->
+    <section class="py-14 sm:py-16 bg-white border-t border-b border-clinic-border" aria-labelledby="physician-strip-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5">
+            <figure class="bg-white border border-clinic-border rounded-2xl overflow-hidden shadow-xs m-0">
+              <img
+                src="img/dr-daya.jpg"
+                alt="Dr. Shashikant A. Daya, MD at Airport Primary Care in Atlanta &amp; East Point, GA"
+                class="w-full h-72 object-contain object-top bg-clinic-slate"
+              />
+              <div id="slot-doctor-note" style="display:none;" class="flex-col items-center justify-center text-center p-8 bg-clinic-sky/60 border-b border-clinic-border min-h-[230px]">
+                <div class="w-16 h-16 rounded-full bg-clinic-navy text-white flex items-center justify-center font-serif font-bold text-xl mb-3 shadow-xs">
+                  SD
+                </div>
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-white px-3 py-1 rounded-full border border-clinic-border mb-1.5">
+                  Lead Attending Physician
+                </span>
+                <div class="font-serif font-bold text-lg text-clinic-navy">Dr. Shashikant A. Daya, MD</div>
+                <div class="text-xs text-clinic-muted mt-1">Primary Care &bull; Preventive Medicine &bull; Immigration Physicals</div>
+              </div>
+              <figcaption class="px-4 py-3.5 bg-white flex flex-wrap items-center justify-between gap-2 text-xs text-clinic-muted">
+                <div>
+                  <span class="font-bold text-clinic-navy block">Dr. Shashikant A. Daya, MD</span>
+                  <span class="text-[11px] text-clinic-blue font-medium">Speaks: English, Spanish &amp; Gujarati</span>
+                </div>
+                <span class="font-semibold text-clinic-ink">404-806-8181</span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Clinical Leadership &amp; Multilingual Access</div>
+            <h2 id="physician-strip-heading" class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-clinic-navy mt-1.5">
+              Dedicated Outpatient Care Led by Dr. Shashikant A. Daya, MD
+            </h2>
+            <p class="text-base text-clinic-muted leading-relaxed mt-4">
+              Patients at Airport Primary Care LLC receive thorough, unhurried medical evaluations, on-site laboratory testing (including A1C, cholesterol, kidney panels, and immigration screening), and coordinated treatment plans across routine check-ups, preventive medicine, chronic conditions, medical weight loss, sleep health, rapid diagnostic testing, and USCIS Form I-693 immigration physicals.
+            </p>
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="p-4 rounded-xl bg-clinic-slate border border-clinic-border">
+                <div class="font-bold text-sm text-clinic-navy">Languages Spoken</div>
+                <div class="text-xs text-clinic-muted mt-1">Clear communication in <strong>English, Spanish, and Gujarati</strong>.</div>
+              </div>
+              <div class="p-4 rounded-xl bg-clinic-slate border border-clinic-border">
+                <div class="font-bold text-sm text-clinic-navy">In-House Diagnostics</div>
+                <div class="text-xs text-clinic-muted mt-1">On-site A1C, cholesterol, kidney labs, TB &amp; rapid testing.</div>
+              </div>
+              <div class="p-4 rounded-xl bg-clinic-slate border border-clinic-border">
+                <div class="font-bold text-sm text-clinic-navy">Immigration Physicals</div>
+                <div class="text-xs text-clinic-muted mt-1">USCIS Form I-693 exams and sealed envelopes ready for filing.</div>
+              </div>
+            </div>
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="dr-daya.html" class="inline-flex items-center gap-2 bg-clinic-navy hover:bg-clinic-blue text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors">
+                <span>View Physician Profile</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a href="contact.html" class="inline-flex items-center gap-2 border border-clinic-border hover:border-clinic-blue text-clinic-navy font-semibold px-6 py-3 rounded-full text-sm transition-colors">
+                <span>Request Appointment</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations (Atlanta & East Point Township) & Regulatory Policies Section -->
+    <section id="areas-section" class="py-14 sm:py-16 bg-clinic-slate" aria-labelledby="areas-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7">
+            <div class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Locations &amp; Communities Served</div>
+            <h2 id="areas-heading" class="font-serif text-2xl sm:text-3xl font-bold text-clinic-navy mt-1">
+              Serving Atlanta, East Point Township &amp; Nearby Communities
+            </h2>
+            <p class="text-sm sm:text-base text-clinic-muted mt-2 leading-relaxed">
+              Located at <strong class="text-clinic-ink">3305 Bobby Brown Pkwy, Atlanta, GA 30344</strong>, directly accessible from <strong class="text-clinic-ink">East Point Township</strong> and Hartsfield-Jackson Atlanta International Airport. By Appointment Only: Mon–Thu (10:00 AM – 5:00 PM).
+            </p>
+
+            <!-- Highlighted Location Cards: Atlanta & East Point Township -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+              <div class="bg-white border-2 border-clinic-blue/25 rounded-2xl p-5 shadow-2xs">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-2.5 py-0.5 rounded-md">Primary Clinic Location</span>
+                <h3 class="font-serif font-bold text-lg text-clinic-navy mt-2">Atlanta, GA (30344)</h3>
+                <p class="text-xs sm:text-sm text-clinic-muted mt-1">3305 Bobby Brown Pkwy, Atlanta, GA 30344</p>
+                <p class="text-xs text-clinic-ink font-medium mt-2">Full primary care, in-house labs &amp; immigration physicals.</p>
+              </div>
+              <div class="bg-white border-2 border-clinic-blue/25 rounded-2xl p-5 shadow-2xs">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-clinic-blue bg-clinic-sky px-2.5 py-0.5 rounded-md">East Point Township Service Area</span>
+                <h3 class="font-serif font-bold text-lg text-clinic-navy mt-2">East Point, GA (East Point Township)</h3>
+                <p class="text-xs sm:text-sm text-clinic-muted mt-1">Minutes from downtown East Point &amp; Bobby Brown Pkwy corridor</p>
+                <p class="text-xs text-clinic-ink font-medium mt-2">Dedicated care for East Point residents in English, Spanish &amp; Gujarati.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 mt-4">
+              <div class="bg-white border border-clinic-border rounded-xl p-3.5 text-center shadow-2xs">
+                <strong class="block text-xs sm:text-sm font-bold text-clinic-navy">Hapeville, GA</strong>
+                <span class="text-[11px] text-clinic-muted">30354</span>
+              </div>
+              <div class="bg-white border border-clinic-border rounded-xl p-3.5 text-center shadow-2xs">
+                <strong class="block text-xs sm:text-sm font-bold text-clinic-navy">College Park, GA</strong>
+                <span class="text-[11px] text-clinic-muted">Nearby Area</span>
+              </div>
+              <div class="bg-white border border-clinic-border rounded-xl p-3.5 text-center shadow-2xs">
+                <strong class="block text-xs sm:text-sm font-bold text-clinic-navy">Fayetteville, GA</strong>
+                <span class="text-[11px] text-clinic-muted">Nearby Area</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-white border border-clinic-border rounded-2xl p-6 sm:p-7 shadow-2xs">
+            <div class="text-xs font-bold uppercase tracking-wider text-clinic-blue">Regulatory &amp; Legal Compliance</div>
+            <h3 class="font-serif text-xl font-bold text-clinic-navy mt-1 mb-4">United States Clinic Policies</h3>
+            <ul class="space-y-3 text-sm">
+              <li>
+                <a href="policies.html#policy-privacy" class="flex items-center justify-between text-clinic-ink hover:text-clinic-blue font-medium">
+                  <span>Privacy Policy (Privacy Officer: Dr. Daya)</span>
+                  <span class="text-clinic-blue">&rarr;</span>
+                </a>
+              </li>
+              <li class="pt-2.5 border-t border-clinic-border">
+                <a href="policies.html#policy-hipaa" class="flex items-center justify-between text-clinic-ink hover:text-clinic-blue font-medium">
+                  <span>HIPAA Notice of Privacy Practices</span>
+                  <span class="text-clinic-blue">&rarr;</span>
+                </a>
+              </li>
+              <li class="pt-2.5 border-t border-clinic-border">
+                <a href="policies.html#policy-terms" class="flex items-center justify-between text-clinic-ink hover:text-clinic-blue font-medium">
+                  <span>Terms of Use &amp; Medical Disclaimer</span>
+                  <span class="text-clinic-blue">&rarr;</span>
+                </a>
+              </li>
+              <li class="pt-2.5 border-t border-clinic-border">
+                <a href="policies.html#policy-cookies" class="flex items-center justify-between text-clinic-ink hover:text-clinic-blue font-medium">
+                  <span>Cookie Policy</span>
+                  <span class="text-clinic-blue">&rarr;</span>
+                </a>
+              </li>
+              <li class="pt-2.5 border-t border-clinic-border">
+                <a href="policies.html#policy-nondiscrimination" class="flex items-center justify-between text-clinic-ink hover:text-clinic-blue font-medium">
+                  <span>Non-Discrimination &amp; Accessibility</span>
+                  <span class="text-clinic-blue">&rarr;</span>
+                </a>
+              </li>
+              <li class="pt-2.5 border-t border-clinic-border">
+                <a href="policies.html#policy-appointments" class="flex items-center justify-between text-clinic-ink hover:text-clinic-blue font-medium">
+                  <span>Appointment &amp; Cancellation Policy</span>
+                  <span class="text-clinic-blue">&rarr;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Structured Multi-Column Footer -->
+  <footer class="bg-clinic-navy text-white mt-16 border-t-4 border-clinic-blue">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <!-- Top Footer Action Strip -->
+      <div class="pb-10 mb-10 border-b border-white/15 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">Putting Patients First in Atlanta &amp; East Point, GA</h2>
+          <p class="text-sky-200 text-sm sm:text-base mt-1">
+            By Appointment Only: Mon–Thu (10:00 AM – 5:00 PM) &bull; Languages Spoken: English, Spanish &amp; Gujarati.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a
+            href="contact.html"
+            class="inline-flex items-center gap-2 bg-white text-clinic-navy hover:bg-clinic-sky font-bold px-6 py-3 rounded-full text-sm transition-colors"
+          >
+            <span>Request Appointment</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <a
+            href="tel:+14048068181"
+            class="inline-flex items-center gap-2 border border-white/40 hover:border-white text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors"
+          >
+            <span>Call 404-806-8181</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Links Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/15">
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-4">Airport Primary Care LLC</h3>
+          <p class="text-sm text-white/85 leading-relaxed mb-4">
+            Outpatient primary care, preventive care, USCIS Form I-693 immigration physicals, chronic care with in-house labs, medical weight loss, sleep health, and rapid testing.
+          </p>
+          <div class="text-sm text-sky-100 space-y-1">
+            <p class="font-semibold text-white">3305 Bobby Brown Pkwy, Atlanta, GA 30344</p>
+            <p class="text-xs text-sky-200">Serving East Point Township &amp; South Metro Atlanta</p>
+            <p>Phone: <a href="tel:+14048068181" class="underline hover:text-white font-semibold">404-806-8181</a></p>
+            <p>Email: <a href="mailto:Airportpc4@gmail.com" class="underline hover:text-white font-semibold">Airportpc4@gmail.com</a></p>
+            <p>Languages: <span class="font-semibold text-white">English, Spanish, Gujarati</span></p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-4">Clinical Services</h3>
+          <ul class="space-y-2.5 text-sm text-white/85">
+            <li><a href="primary-care.html" class="hover:text-white hover:underline">Primary Care &amp; Annual Check-Ups</a></li>
+            <li><a href="preventive-care.html" class="hover:text-white hover:underline">Preventive Care</a></li>
+            <li><a href="immigration-exams.html" class="hover:text-white hover:underline">Immigration Physicals (Form I-693)</a></li>
+            <li><a href="chronic-care.html" class="hover:text-white hover:underline">Chronic Condition Care</a></li>
+            <li><a href="weight-sleep.html" class="hover:text-white hover:underline">Medical Weight Loss &amp; Sleep Health</a></li>
+            <li><a href="rapid-testing.html" class="hover:text-white hover:underline">Rapid Diagnostic Testing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-4">Practice &amp; Locations</h3>
+          <ul class="space-y-2.5 text-sm text-white/85">
+            <li><a href="index.html" class="hover:text-white hover:underline">Home Overview</a></li>
+            <li><a href="dr-daya.html" class="hover:text-white hover:underline">Dr. Shashikant A. Daya, MD</a></li>
+            <li><a href="contact.html" class="hover:text-white hover:underline">Contact Us &amp; Appointment Request</a></li>
+            <li><a href="index.html#areas-section" class="hover:text-white hover:underline">Atlanta &amp; East Point Locations</a></li>
+          </ul>
+          <div class="mt-4 p-3 rounded-xl bg-red-950/60 border border-red-400/30 text-xs text-red-200 font-semibold">
+            Medical Emergency? Call 911 immediately.
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-sky-300 mb-4">Regulatory &amp; Legal Notices</h3>
+          <ul class="space-y-2.5 text-sm text-white/85">
+            <li><a href="policies.html#policy-privacy" class="hover:text-white hover:underline">Privacy Policy (Privacy Officer: Dr. Daya)</a></li>
+            <li><a href="policies.html#policy-hipaa" class="hover:text-white hover:underline">HIPAA Notice of Privacy Practices</a></li>
+            <li><a href="policies.html#policy-terms" class="hover:text-white hover:underline">Terms of Use &amp; Medical Disclaimer</a></li>
+            <li><a href="policies.html#policy-cookies" class="hover:text-white hover:underline">Cookie Policy</a></li>
+            <li><a href="policies.html#policy-nondiscrimination" class="hover:text-white hover:underline">Non-Discrimination &amp; Accessibility</a></li>
+            <li><a href="policies.html#policy-appointments" class="hover:text-white hover:underline">Appointment &amp; Cancellation Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/70 text-center sm:text-left">
+        <span>&copy; <span id="copyright-year">2026</span> Airport Primary Care LLC. All rights reserved.</span>
+        <p class="footer-credit">
+          Design and managed by
+          <a href="https://www.medicalofficeforce.com/digital-marketing-solutions/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">
+            Medical Office Force
+          </a>
+        </p>
+        <span>3305 Bobby Brown Pkwy, Atlanta, GA 30344 &bull; Serving East Point, GA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Navigation & Live Service Search Filter Script -->
+  <script>
+    (function () {
+      const dropdownBtn = document.getElementById('services-dropdown-btn');
+      const dropdownMenu = document.getElementById('services-dropdown-menu');
+      const servicesChevron = document.getElementById('services-chevron');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+
+      function closeDropdown() {
+        if (dropdownMenu && dropdownBtn) {
+          dropdownMenu.classList.add('hidden');
+          dropdownBtn.setAttribute('aria-expanded', 'false');
+          if (servicesChevron) servicesChevron.classList.remove('rotate-180');
+        }
+      }
+
+      function closeMobileDrawer() {
+        if (mobileDrawer && mobileBtn) {
+          mobileDrawer.classList.add('hidden');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      if (dropdownBtn && dropdownMenu) {
+        dropdownBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const isHidden = dropdownMenu.classList.contains('hidden');
+          dropdownMenu.classList.toggle('hidden', !isHidden);
+          dropdownBtn.setAttribute('aria-expanded', String(isHidden));
+          if (servicesChevron) servicesChevron.classList.toggle('rotate-180', isHidden);
+        });
+      }
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => {
+          const isHidden = mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden', !isHidden);
+          mobileBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+
+      document.addEventListener('click', (e) => {
+        const wrap = document.getElementById('services-dropdown-wrap');
+        if (wrap && !wrap.contains(e.target)) {
+          closeDropdown();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDropdown();
+          closeMobileDrawer();
+        }
+      });
+
+      // Live Service Filter on Home Page
+      const searchInput = document.getElementById('service-search-input');
+      const cards = document.querySelectorAll('[data-service-card]');
+      const statusEl = document.getElementById('service-filter-status');
+      const emptyEl = document.getElementById('no-services-match');
+      const resetBtn = document.getElementById('reset-service-search');
+
+      function filterCards() {
+        if (!searchInput || !cards.length) return;
+        const q = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach((card) => {
+          const hay = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+          const match = !q || hay.includes(q);
+          card.classList.toggle('hidden', !match);
+          if (match) visibleCount++;
+        });
+
+        if (statusEl) {
+          statusEl.textContent = q
+            ? `Showing ${visibleCount} matching department${visibleCount === 1 ? '' : 's'} for "${searchInput.value.trim()}"`
+            : `Showing all ${cards.length} clinical departments`;
+        }
+        if (emptyEl) {
+          emptyEl.classList.toggle('hidden', visibleCount > 0);
+        }
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', filterCards);
+      }
+      if (resetBtn && searchInput) {
+        resetBtn.addEventListener('click', () => {
+          searchInput.value = '';
+          filterCards();
+          searchInput.focus();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
